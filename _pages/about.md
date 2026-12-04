@@ -21,7 +21,8 @@ redirect_from:
     <p>I study <strong>approximate counting and sampling</strong> in theoretical computer science, with a focus on random structures and algorithms inspired by statistical physics.</p>
     <p>I am advised by <a href="https://jhc.sjtu.edu.cn/~kuanyang/">Kuan Yang</a>. I received my B.E. in Computer Science from Shanghai Jiao Tong University in 2023 through the ACM Honor Class.</p>
     <ul class="text-links profile__links" role="list">
-      <li><a href="{{ '/files/cv.pdf' | relative_url }}">CV</a></li>
+      <li><a href="{{ '/files/cv.pdf' | relative_url }}" hreflang="en">CV (English)</a></li>
+      <li><a href="{{ '/files/cv-zh.pdf' | relative_url }}" hreflang="zh-Hans" lang="zh-Hans" download="Zhidan-Li-CV-zh.pdf">中文简历</a></li>
       <li><a href="mailto:{{ site.author.email }}">Email</a></li>
       {% if site.author.github %}<li><a href="https://github.com/{{ site.author.github }}" rel="me">GitHub</a></li>{% endif %}
       {% if site.author.orcid %}<li><a href="{{ site.author.orcid }}" rel="me">ORCID</a></li>{% endif %}
