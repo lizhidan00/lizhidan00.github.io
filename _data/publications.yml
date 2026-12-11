@@ -103,31 +103,34 @@ papers:
       The algorithm truncates unlikely configurations and samples on fixed-size
       slices using concentration estimates and high-dimensional expansion.
 
-  - title: "Counting and sampling anti-ferromagnetic Potts models on random regular bipartite graphs in the non-uniqueness regime"
-    authors: [Zhidan Li, Siyu Liu, Kuan Yang]
+  - title: "Counting antiferromagnetic Potts models on random regular bipartite graphs"
+    authors: [Zhidan Li, Siyu Liu, Sihan Wang, Kuan Yang]
     year: 2026
     venue: Preprint
     pdf: /files/publications/bipartite-anti-ferro-Potts.pdf
     arxiv: https://arxiv.org/abs/2606.21250
     bibtex: |-
-      @misc{LiLiuYang2026Potts,
-        title = {Counting and sampling anti-ferromagnetic {Potts} models on random regular bipartite graphs in the non-uniqueness regime},
-        author = {Li, Zhidan and Liu, Siyu and Yang, Kuan},
+      @misc{LiLiuWangYang2026Potts,
+        title = {Counting antiferromagnetic {Potts} models on random regular bipartite graphs},
+        author = {Li, Zhidan and Liu, Siyu and Wang, Sihan and Yang, Kuan},
         year = {2026},
         eprint = {2606.21250},
         archivePrefix = {arXiv},
         url = {https://arxiv.org/abs/2606.21250}
       }
     summary: >-
-      For the antiferromagnetic Potts model with at least three spin states on
-      random regular bipartite graphs, we prove exponentially slow mixing of
-      single-site Glauber dynamics at sufficiently low temperature and
-      sufficiently large degree relative to
-      the number of spin states, with high probability over the graph. In the
-      same regime, ordered-phase decompositions and polymer expansions give a
-      deterministic fully polynomial-time approximation scheme for the partition
-      function. The counting result also includes proper colorings at zero
-      temperature.
+      For every fixed number of colors q ≥ 2, degree Δ ≥ 3, and rational
+      monochromatic-edge weight B ∈ [0, 1], we give a deterministic fully
+      polynomial-time approximation scheme for the partition function of the
+      antiferromagnetic Potts model on a uniformly random simple Δ-regular
+      bipartite graph, with high probability over the graph. The result covers
+      all antiferromagnetic parameters, including proper colorings and the
+      critical threshold, without requiring large degree or an even number of
+      colors. For q ≥ 3 and Δ(1 − B) > q, every ergodic Markov chain with the
+      Gibbs stationary distribution that updates at most a sufficiently small
+      constant fraction of vertices per step mixes exponentially slowly, with
+      high probability. The counting algorithm combines color-frequency windows,
+      zero-free polynomials, and Barvinok interpolation.
 
   - title: "FPTAS for Holant problems with log-concave signatures"
     authors: [Kun He, Zhidan Li, Guoliang Qiu, Chihao Zhang]
