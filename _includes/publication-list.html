@@ -40,7 +40,9 @@
       </div>
       <div class="publication__links">
         <a href="{{ paper.pdf | relative_url }}" aria-label="PDF of {{ publication_label }}">PDF</a>
-        <a href="{{ paper.arxiv | escape }}" aria-label="arXiv entry for {{ publication_label }}">arXiv</a>
+        {% if paper.arxiv %}
+          <a href="{{ paper.arxiv | escape }}" aria-label="arXiv entry for {{ publication_label }}">arXiv</a>
+        {% endif %}
         {% if paper.doi %}
           <a href="{{ paper.doi | escape }}" aria-label="DOI for {{ publication_label }}">DOI</a>
         {% endif %}
