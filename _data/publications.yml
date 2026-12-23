@@ -4,6 +4,31 @@ author_links:
   Chihao Zhang: http://chihaozhang.com/
 
 papers:
+  - title: "Zero-freeness and Approximate Counting for Potts Antiferromagnets on Sparse Erdős-Rényi Random Graphs under Condensation"
+    authors: [Zhidan Li, Shuai Shao, Ke Shi, Kuan Yang]
+    year: 2026
+    venue: Preprint
+    pdf: /files/publications/random-graph-condensation.pdf
+    bibtex: |-
+      @misc{LiShaoShiYang2026Condensation,
+        title = {Zero-freeness and Approximate Counting for {Potts} Antiferromagnets on Sparse {Erd{\H{o}}s-R{\'e}nyi} Random Graphs under Condensation},
+        author = {Li, Zhidan and Shao, Shuai and Shi, Ke and Yang, Kuan},
+        year = {2026},
+        note = {Preprint},
+        url = {https://lizhidan00.github.io/files/publications/random-graph-condensation.pdf}
+      }
+    summary: >-
+      We give a deterministic fully polynomial-time approximation scheme for the
+      partition function of the q-state Potts antiferromagnet on sparse Erdős-Rényi
+      random graphs G(n, d/n). For fixed q ≥ 2 and rational edge weight w ∈ [0, 1],
+      with q ≥ 3 when w = 0, the algorithm succeeds with high probability over
+      the graph for every fixed average degree d > 0 below the condensation threshold.
+      For any fixed η > 0 and sufficiently large fixed d, this gives an FPTAS
+      for counting proper q-colorings whenever q ≥ (1 + η)d/(2 log d).
+      For w < 1, we use small subgraph conditioning to show that, with high
+      probability, the partition function has no zeros in a fixed complex
+      neighborhood of [w, 1]. This allows us to apply Barvinok’s interpolation method.
+
   - title: "Rapid Mixing for Sampling Colorings of Random Graphs up to Tree Uniqueness Threshold"
     authors: [Zhidan Li, Kuan Yang]
     year: 2026
