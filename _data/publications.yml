@@ -9,13 +9,16 @@ papers:
     year: 2026
     venue: Preprint
     pdf: /files/publications/random-graph-condensation.pdf
+    arxiv: https://arxiv.org/abs/2612.39532
     bibtex: |-
       @misc{LiShaoShiYang2026Condensation,
         title = {Zero-freeness and Approximate Counting for {Potts} Antiferromagnets on Sparse {Erd{\H{o}}s-R{\'e}nyi} Random Graphs under Condensation},
         author = {Li, Zhidan and Shao, Shuai and Shi, Ke and Yang, Kuan},
         year = {2026},
-        note = {Preprint},
-        url = {https://lizhidan00.github.io/files/publications/random-graph-condensation.pdf}
+        eprint = {2612.39532},
+        archivePrefix = {arXiv},
+        primaryClass = {math.PR},
+        url = {https://arxiv.org/abs/2612.39532}
       }
     summary: >-
       We give a deterministic fully polynomial-time approximation scheme for the
