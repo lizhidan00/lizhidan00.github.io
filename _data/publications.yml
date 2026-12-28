@@ -6,6 +6,30 @@ author_links:
   Chihao Zhang: http://chihaozhang.com/
 
 papers:
+  - title: "Condensation and Counting in Random *k*-SAT"
+    authors: [Kun He, Zhidan Li, Kuan Yang]
+    year: 2026
+    venue: Preprint
+    pdf: /files/publications/random-sat-condensation.pdf
+    bibtex: |-
+      @misc{HeLiYang2026SATCondensation,
+        title = {Condensation and Counting in Random {k-SAT}},
+        author = {He, Kun and Li, Zhidan and Yang, Kuan},
+        year = {2026},
+        note = {Preprint},
+        url = {https://lizhidan00.github.io/files/publications/random-sat-condensation.pdf}
+      }
+    summary: >-
+      For every sufficiently large fixed *k*, we determine the condensation
+      threshold of random *k*-SAT and show that it coincides with the Bethe
+      threshold. Both occur where the tree predictions for the free entropy
+      of the formula and the local entropy around a uniform solution cross.
+      At every fixed clause density below this threshold, we give a deterministic
+      algorithm that approximates the number of solutions in time polynomial
+      in the number of variables n and 1/ε. With probability 1 − O(1/n) over
+      the random formula, the relative error is at most ε simultaneously for
+      all clause prefixes and all 0 < ε ≤ 1/2.
+
   - title: "Zero-freeness and Approximate Counting for Potts Antiferromagnets on Sparse Erdős-Rényi Random Graphs under Condensation"
     authors: [Zhidan Li, Shuai Shao, Ke Shi, Kuan Yang]
     year: 2026
