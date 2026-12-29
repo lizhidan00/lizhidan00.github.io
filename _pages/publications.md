@@ -2,6 +2,9 @@
 layout: academic
 title: Publications
 permalink: /publications/
+heading_link:
+  url: /publications/ai-and-credit/
+  label: A note on AI and credit
 redirect_from:
   - /papers/
 ---
