@@ -7,6 +7,7 @@ author_links:
 
 papers:
   - title: "Condensation and Counting in Random *k*-SAT"
+    ai_credit_note: true
     authors: [Kun He, Zhidan Li, Kuan Yang]
     year: 2026
     venue: Preprint
