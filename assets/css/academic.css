@@ -397,13 +397,11 @@ main {
 
 .page-heading h1 a {
   color: inherit;
-  text-decoration-color: var(--accent-light);
-  text-underline-offset: 0.1em;
+  text-decoration: none;
 }
 
 .page-heading h1 a:hover {
   color: var(--accent);
-  text-decoration-color: currentColor;
 }
 
 .page-content {
