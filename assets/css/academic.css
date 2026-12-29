@@ -248,7 +248,6 @@ main {
 
 .publication-list {
   padding: 0;
-  border-top: 1px solid var(--rule);
   list-style: none;
 }
 
@@ -261,7 +260,11 @@ main {
   border-bottom: 1px solid var(--rule);
 }
 
-.publication__title {
+.publication:first-child {
+  padding-top: 0;
+}
+
+.page-content .publication__title {
   color: #365872;
   font-family: inherit;
   font-size: clamp(1.125rem, 1.5vw, 1.25rem);
