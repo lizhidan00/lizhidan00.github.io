@@ -32,7 +32,16 @@
       {% if page.url == '/' %}
         {{ content }}
       {% else %}
-        <div class="page-heading"><h1>{{ page.title | escape }}</h1></div>
+        <div class="page-heading">
+          {% if page.heading_link %}
+            <a class="page-heading__link" href="{{ page.heading_link.url | relative_url }}">
+              <h1>{{ page.title | escape }}</h1>
+              <span>{{ page.heading_link.label | escape }}</span>
+            </a>
+          {% else %}
+            <h1>{{ page.title | escape }}</h1>
+          {% endif %}
+        </div>
         <div class="page-content">{{ content }}</div>
       {% endif %}
     </main>

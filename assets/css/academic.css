@@ -385,6 +385,23 @@ main {
   letter-spacing: -0.035em;
 }
 
+.page-heading__link {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.35rem 1.25rem;
+  text-decoration: none;
+}
+
+.page-heading__link span {
+  text-decoration: underline;
+  text-decoration-thickness: inherit;
+}
+
+.page-heading__link:hover h1 {
+  color: var(--accent);
+}
+
 .page-content {
   margin-top: 1.75rem;
 }
