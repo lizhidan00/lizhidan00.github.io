@@ -270,6 +270,13 @@ main {
   text-wrap: pretty;
 }
 
+.publication__star {
+  padding: 0.25em;
+  font-size: 0.8em;
+  vertical-align: 0.25em;
+  text-decoration: none;
+}
+
 .publication__details {
   flex: 1;
   min-width: 0;
