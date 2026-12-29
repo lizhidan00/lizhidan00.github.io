@@ -242,7 +242,7 @@ main {
   font-weight: 600;
 }
 
-.page-content h2 {
+.page-content > h2 {
   font-size: clamp(1.95rem, 3.5vw, 2.6rem);
 }
 
@@ -264,7 +264,7 @@ main {
   padding-top: 0;
 }
 
-.page-content .publication__title {
+.publication__title {
   color: #365872;
   font-family: inherit;
   font-size: clamp(1.125rem, 1.5vw, 1.25rem);
