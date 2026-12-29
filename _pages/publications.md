@@ -4,7 +4,7 @@ title: Publications
 permalink: /publications/
 heading_link:
   url: /publications/ai-and-credit/
-  label: A note on AI and credit
+  description: Read my personal views on AI and research credit
 redirect_from:
   - /papers/
 ---

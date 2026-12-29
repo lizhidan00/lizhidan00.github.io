@@ -33,14 +33,13 @@
         {{ content }}
       {% else %}
         <div class="page-heading">
-          {% if page.heading_link %}
-            <a class="page-heading__link" href="{{ page.heading_link.url | relative_url }}">
-              <h1>{{ page.title | escape }}</h1>
-              <span>{{ page.heading_link.label | escape }}</span>
-            </a>
-          {% else %}
-            <h1>{{ page.title | escape }}</h1>
-          {% endif %}
+          <h1>
+            {% if page.heading_link %}
+              <a href="{{ page.heading_link.url | relative_url }}" aria-description="{{ page.heading_link.description | escape }}">{{ page.title | escape }}</a>
+            {% else %}
+              {{ page.title | escape }}
+            {% endif %}
+          </h1>
         </div>
         <div class="page-content">{{ content }}</div>
       {% endif %}
